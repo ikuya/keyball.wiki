@@ -73,7 +73,7 @@ index 09fe537..a6220ca 100644
 ```
 
 - auto_mouse_layerタイムアウトの最小値を100msecから1000msecに、最大値を1000msecから10000msecにした
-- auto_mouse_layerタイムアウトの増加量(kb_11)、減少量(kb_12)を50msecから500msecにした
+- auto_mouse_layerタイムアウトの増加量(kb11)、減少量(kb12)を50msecから500msecにした
 
 ```
 $ git diff                                                        
@@ -118,7 +118,7 @@ https://github.com/Yowkees/keyball/blob/main/qmk_firmware/keyboards/keyball/lib/
 auto_mause_layerは、トラックボールが動かされると自動的にマウスレイヤ（layer 6）に移動する機能。kb10でON/OFFできる。初期値はOFFなので、firmwareを書き込んだ直後は有効化されていないことに注意。
 
 auto_mouse_layer有効時に、マウスレイヤに移動してから動きがないまま一定時間が経つと layer 0に戻る。
-layer 0に戻るまでの時間（タイムアウト時間）はkb11/12で変更できる。タイムアウト時間はkb11で50msec増え、kb12で50msec減る。最小値は100msec、最大値は10000msec（最大値はfirmwareを改変して増やした。元々は1000msecだった）。
+layer 0に戻るまでの時間（タイムアウト時間）はkb11/12で変更できる。タイムアウト時間はkb11で500msec増え、kb12で500msec減る。最小値は1000msec、最大値は60000msec（firmwareを改変しており、元々の数値ではない）。
 
 各種設定はkb1で永続化される(EEPROMに書き込まれる）。kb0でリセットされる。
 永続化された設定は、Firmwareをビルドし直しPro Micro Web UpdaterでFlashし直しても初期化されない（異なる種類のfirmwareを書き込んだらさすがに初期化されるのではないか。ビルドオプションを変えるとか。）
