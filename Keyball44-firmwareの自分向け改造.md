@@ -2,10 +2,13 @@ Yowkeesさんのデフォルトfirmwareに以下の手を加えている。
 macnook(togakushi): $HOME/pub/keyball (my-config branch) 
 
 ビルド方法については↓こちらを参照
+
 https://github.com/Yowkees/keyball/tree/main/qmk_firmware/keyboards/keyball
 
 ProMicroへのfirmwareの書き込みは↓こちらのWeb Updaterを使用
+
 https://sekigon-gonnoc.github.io/promicro-web-updater/index.html
+
 
 - レイヤの追加 4 → 7 
 - デフォルトのスクロール速度を遅く 4 → 5
