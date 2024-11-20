@@ -72,7 +72,8 @@ index 09fe537..a6220ca 100644
      return state;
 ```
 
-- auto_mouse_layerタイムアウトの最大値を1000msecから10000msecにした
+- auto_mouse_layerタイムアウトの最小値を100msecから1000msecに、最大値を1000msecから10000msecにした
+- auto_mouse_layerタイムアウトの増加量(kb_11)、減少量(kb_12)を50msecから500msecにした
 
 ```
 $ git diff                                                        
@@ -84,11 +85,27 @@ index 07efac7..ee2e1a7 100644
  const uint8_t SCROLL_DIV_MAX = 7;
  
  const uint16_t AML_TIMEOUT_MIN = 100;
--const uint16_t AML_TIMEOUT_MAX = 1000;
+-const uint16_t AML_TIMEOUT_MAX = 10000; // 1000 -> 10000に増やした
 +const uint16_t AML_TIMEOUT_MAX = 10000; // 1000 -> 10000に増やした
  const uint16_t AML_TIMEOUT_QU  = 50;   // Quantization Unit
  
  static const char BL = '\xB0'; // Blank indicator character
+@@ -737,13 +737,13 @@ bool process_record_kb(uint16_t keycode, keyrecord_t *record) {
+                 break;
+             case AML_I50:
+                 {
+-                    uint16_t v = get_auto_mouse_timeout() + 50;
++                    uint16_t v = get_auto_mouse_timeout() + 500; // 増加量を50 -> 500にした
+                     set_auto_mouse_timeout(MIN(v, AML_TIMEOUT_MAX));
+                 }
+                 break;
+             case AML_D50:
+                 {
+-                    uint16_t v = get_auto_mouse_timeout() - 50;
++                    uint16_t v = get_auto_mouse_timeout() - 500; // 減少量を50 -> 500にした
+                     set_auto_mouse_timeout(MAX(v, AML_TIMEOUT_MIN));
+                 }
+                 break;
 ```
 
 -----
