@@ -1,5 +1,5 @@
 Yowkeesさんのデフォルトfirmwareに以下の手を加えている。
-macnook(togakushi): $HOME/pub/keyball (my-config branch) 
+macbook(togakushi): $HOME/pub/keyball (my-config branch) 
 
 ビルド方法については↓こちらを参照
 
