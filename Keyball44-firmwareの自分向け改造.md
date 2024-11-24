@@ -15,7 +15,7 @@ https://sekigon-gonnoc.github.io/promicro-web-updater/index.html
 https://github.com/Yowkees/keyball/compare/main...ikuya:keyball:my-config
 
 - レイヤの追加 4 → 7 
-- デフォルトのスクロール速度を遅く 4 → 5
+- デフォルトのスクロール速度を遅く 4 → 6
 - スクロールモードの無効化 （明示的にボタン kb7 を押したときだけスクロールモードになる ）
 - auto_mouse_layerタイムアウトのデフォルト値を 60000msecにした（デフォルトはqmk firmwareにおいて650msecにdefineされている）
 - auto_mouse_layerタイムアウトの最小値を100msecから1000msecに、最大値を1000msecから600000msecにした
