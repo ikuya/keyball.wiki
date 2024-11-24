@@ -11,6 +11,7 @@ https://sekigon-gonnoc.github.io/promicro-web-updater/index.html
 
 ---
 変更点についてはmainとmy-configの差分を参照。
+
 https://github.com/Yowkees/keyball/compare/main...ikuya:keyball:my-config
 
 - レイヤの追加 4 → 7 
