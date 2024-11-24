@@ -36,3 +36,5 @@ layer 0に戻るまでの時間（タイムアウト時間）はkb11/12で変更
 各種設定はkb1で永続化される(EEPROMに書き込まれる）。kb0でリセットされる。
 永続化された設定は、Firmwareをビルドし直しPro Micro Web UpdaterでFlashし直しても初期化されない（異なる種類のfirmwareを書き込んだらさすがに初期化されるのではないか。ビルドオプションを変えるとか。）
 
+もしキーボードを接続し直した際にauto mause layerのタイムアウト値が60000msecではなくなっていたら、一度kb0でEEPROMをリセットし(auto mouse layerもOFFになる）、kb10でもう一度auto mouse layerをONにするとよい。
+
