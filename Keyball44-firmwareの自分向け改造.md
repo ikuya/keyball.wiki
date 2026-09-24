@@ -5,6 +5,8 @@ macbook(togakushi): $HOME/pub/keyball (my-config branch)
 
 https://github.com/Yowkees/keyball/tree/main/qmk_firmware/keyboards/keyball
 
+注: `make SKIP_GIT=yes keyball/keyball44:via` ← keymaps/via/ 配下のコードを改変しているので、via を指定する必要がある。
+
 ProMicroへのfirmwareの書き込みは↓こちらのWeb Updaterを使用
 
 https://sekigon-gonnoc.github.io/promicro-web-updater/index.html
