@@ -11,6 +11,8 @@ ProMicroへのfirmwareの書き込みは↓こちらのWeb Updaterを使用
 
 https://sekigon-gonnoc.github.io/promicro-web-updater/index.html
 
+注: keyballが認識されない場合、Pro Micro下部にあるリセットボタンを素早く2回押す必要がある。
+
 ---
 変更点についてはmainとmy-configの差分を参照。
 
