@@ -42,3 +42,6 @@ layer 0に戻るまでの時間（タイムアウト時間）はkb11/12で変更
 
 もしキーボードを接続し直した際にauto mause layerのタイムアウト値が60000msecではなくなっていたら、一度kb0でEEPROMをリセットし(auto mouse layerもOFFになる）、kb10でもう一度auto mouse layerをONにするとよい。
 
+---
+
+再生・次の曲・前の曲などの特殊キーの割り当てを有効化するためには、`rules.mk` に `EXTRAKEY_ENABLE = yes` を指定してからファームウェアビルドする必要がある。
