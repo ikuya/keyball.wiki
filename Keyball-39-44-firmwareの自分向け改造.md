@@ -45,3 +45,4 @@ layer 0に戻るまでの時間（タイムアウト時間）はkb11/12で変更
 ---
 
 再生・次の曲・前の曲などの特殊キーの割り当てを有効化するためには、`rules.mk` に `EXTRAKEY_ENABLE = yes` を指定してからファームウェアビルドする必要がある。
+- 2026.09.29 Keyball39:via の [rules.mk](https://github.com/ikuya/keyball/blob/my-config/qmk_firmware/keyboards/keyball/keyball39/keymaps/via/rules.mk) で有効化の設定を追加した。
